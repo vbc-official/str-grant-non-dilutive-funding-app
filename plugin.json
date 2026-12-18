@@ -1,0 +1,17 @@
+{
+  "name": "str-grant-non-dilutive-funding-app",
+  "displayName": "Structuring Non-Dilutive R&D Grant and Innovation Award Applications (Cấu trúc hồ sơ xin tài trợ R&D và quỹ đổi mới không pha loãng cổ phần)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-grant-non-dilutive-funding-app",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structuring Non-Dilutive R&D Grant and Innovation Award Applications | Cấu trúc hồ sơ xin tài trợ R&D và quỹ đổi mới không pha loãng cổ phần - Lập kế hoạch và hoàn thiện hồ sơ xin tài",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-grant-non-dilutive-funding-app (Cấu trúc hồ sơ xin tài trợ R&D và quỹ đổi mới không pha loãng cổ phần) to my current task",
+    "Validate inputs and checklist for str-grant-non-dilutive-funding-app"
+  ]
+}
